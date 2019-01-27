@@ -104,6 +104,15 @@ Example:
 $> mvn aion4j:get-balance -Daddress=<address>
 ```
 
+### 4. To create a new account with balance
+```
+### 8. To create a new account
+This creates the specified account in storage with the provided balance for testing.
+```
+$> mvn aion4j:create-account -Daddress=a0xxxxx -Dbalance=<value>
+```
+```
+
 ## Using Aion Kernel (AVM Testnet)
 For remote deployment support, there is a separate &lt;profile&gt; section in the pom.xml with profile id "remote". So to trigger aion4j goals for remote Aion kernel, you need to pass "-Premote"  in the maven command.
 Alternatively, you can change the "mode" property in the plugin configuration (pom.xml) to "remote" to enable remote deployment by default.
@@ -178,12 +187,16 @@ $> mvn aion4j:transfer -Dweb3rpc.url=http://host:port -Dfrom=a0xxx -Dto=a0xxxxxx
 ```
 $> mvn aion4j:get-balance -Dweb3rpc.url=http://host:port -Daddress=a0xxxx -Premote
 ```
-
-### 7. To get logs
+### 8. To create a new account
+```
+$> mvn aion4j:create-account -Dweb3rpc.url=http://host:port -Dpassword=test123 -Premote
+```
+### 9. To get logs
 
 ```
 $> mvn aion4j:get-logs -Dweb3rpc.url=http://host:port [-DfromBlock=<blockno>] [-DtoBlock=<blockno>] [-Daddress=[comma separated addresses]] [-Dtopics=[comma separated topics]] [-Dblockhash=<blockhash>] -Premote
 ```
+
 
 
 
