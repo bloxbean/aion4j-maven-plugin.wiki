@@ -124,9 +124,11 @@ mvn aion4j:deploy -Dweb3rpc.url=http://host:port -Daddress=ax000000 -Premote
 Example: 
 
 ```
-export web3rpc.url=http://<host>:<port>
+export web3rpc_url=http://<host>:<port>
 export address=a0xxxxxxxx
 ```
+Note: To set web3rpc.url through environment variable, you need to set/export web3rpc_url. "." should be replaced with "_".
+
 ### 1. To unlock the account and deploy, run
 
 You should get a transaction hash as output.
