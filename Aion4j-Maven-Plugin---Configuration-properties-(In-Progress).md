@@ -1,0 +1,13 @@
+#### Plugin properties in pom.xml
+
+1. avmLibDir
+2. storagePath
+3. mode
+4. localDefaultAddress
+5. dappJar
+
+#### Other properties for mvn command line
+1. gas
+2. gasPrice
+
+
