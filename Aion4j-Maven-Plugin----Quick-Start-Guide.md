@@ -1,4 +1,4 @@
-Aion4j Maven Plugin provides end to end development support for AVM based java smart contract. It support development on both embedded AVM and remote Aion kernel. 
+Aion4j Maven Plugin provides end to end development support for AVM based smart contract in java. It supports development on both embedded AVM and remote Aion kernel. 
 
 ### Pre-requisites
 1. Java 10 and above
@@ -14,11 +14,11 @@ $> mvn archetype:generate -DarchetypeGroupId=org.aion4j -DarchetypeArtifactId=av
 ```
 Follow the instruction to enter groupId, artifactId and package information to generate the project.
 
-The generated project has a sample java contract file.
+The generated project has a sample HelloAVM contract.
 
 ### 2. Edit pom.xml
 
-Open pom.xml file in the generated project and change aion4j maven plugin version to the latest release version. Please refer to [aion4j maven plugin](https://github.com/satran004/aion4j-maven-plugin) project page for the latest release version.
+Edit pom.xml file in the generated project and change &lt;aion4j.maven.plugin&gt; version to the latest release version. Please refer to [aion4j maven plugin](https://github.com/satran004/aion4j-maven-plugin) project page for the latest release version.
 
 ```
 <properties>
@@ -28,7 +28,7 @@ Open pom.xml file in the generated project and change aion4j maven plugin versio
 </properties>
 ``` 
 ### 3. Initialize and copy required AVM libraries
-By default, the plugin will copy required avm jars to the lib folder under the project directory. But you can also point to a different avm lib folder by changing the aion4j plugin configuration in pom.xml if you want to use a different version of AVM. But for now, let's use the default avm version bundled in the plugin.
+By default, the plugin will copy required avm jars to the lib folder under the project directory. But you can also point to a different avm lib folder by changing "avmLibDir" property in aion4j plugin configuration in pom.xml if you want to use a different version of AVM. But for now, let's use the default avm version bundled in the plugin.
 
 ```
 $> mvn initialize
@@ -106,14 +106,16 @@ $> mvn aion4j:get-balance -Daddress=<address>
 
 ## Using Aion Kernel (AVM Testnet)
 For remote deployment support, there is a separate &lt;profile&gt; section in the pom.xml with profile id "remote". So to trigger aion4j goals for remote Aion kernel, you need to pass "-Premote"  in the maven command.
+Alternatively, you can change the "mode" property in the plugin configuration (pom.xml) to "remote" to enable remote deployment by default.
 
 The aion4j maven goals takes information like web3rpc.url, address from one of the below in the following order
 * -D properties in maven command.  
 Example:
 ```
-mvn aion4j:deploy -Dweb3rpc.url=http://host:port -Daddress=ax000000
+mvn aion4j:deploy -Dweb3rpc.url=http://host:port -Daddress=ax000000 -Premote
 ```
-* Through environment variables. Example: 
+* Through environment variables. In this approach, you don't need to pass address, web3rpc.url in the mvn command.
+Example: 
 
 ```
 export web3rpc.url=http://<host>:<port>
@@ -121,16 +123,67 @@ export address=a0xxxxxxxx
 ```
 ### 1. To unlock the account and deploy, run
 
+You should get a transaction hash as output.
+
 ```
-$> mvn aion4j:deploy -Dweb3rpc.url=http://host:port -Daddress=ax00000 -Dpassword=<password>
+$> mvn aion4j:deploy -Dweb3rpc.url=http://host:port -Daddress=ax00000 -Dpassword=<password> -Premote
 ```
 
 You can also unlock the account explicitely and then deploy 
 ```
-$> mvn aion4j:unlock -Dweb3rpc.url=http://host:port -Daddress=ax00000
-$> mvn aion4j:deploy -Dweb3rpc.url=http://host:port -Daddress=ax00000
+$> mvn aion4j:unlock -Dweb3rpc.url=http://host:port -Daddress=ax00000 -Premote
+$> mvn aion4j:deploy -Dweb3rpc.url=http://host:port -Daddress=ax00000 -Premote
 ```
 Note: Make sure the above account has sufficient balance for deployment.
+
+### 2. Get transaction receipt
+Use the transaction hash from the above step to get the details.
+
+```
+$> mvn aion4j:get-receipt -DtxHash=<tx_hash> -Dweb3rpc.url=http://host:port -Premote
+```
+You should see a json output. Get the "contractAddress" value for the deployed contract address.
+
+### 3. Call contract method
+This goal makes a web3 rpc call for "eth_call" function to remote kernel.
+
+```
+$> mvn aion4j:call -Dweb3rpc.url=http://host:port -Daddress=a0xxxx -Dcontract=a0xxxxxx -Dmethod=greet -Dargs="-T AVMTestnet" -Premote
+```
+
+or, if web3rpc.url and address are set as environment variable (through export / set command), use following
+
+```
+mvn aion4j:call -Dcontract=a0xxxxxx -Dmethod=greet -Dargs="-T AVMTestnet" -Premote
+```
+### 4. Send contract transaction
+This goal makes a web3 rpc call for "eth_sendTransaction" function to remote kernel
+
+```
+$> mvn aion4j:contract-txn -Dweb3rpc.url=http://host:port -Daddress=a0xxxx -Dcontract=a0xxxxxx -Dmethod=greet -Dargs="-T AVMTestnet" -Premote
+```
+
+or, if web3rpc.url and address are set as environment variable (through export / set command), use following
+
+```
+$> mvn aion4j:contract-txn -Dcontract=a0xxxxxx -Dmethod=greet -Dargs="-T AVMTestnet" -Premote
+```
+### 5. To transfer from one address to another
+
+```
+$> mvn aion4j:transfer -Dweb3rpc.url=http://host:port -Dfrom=a0xxx -Dto=a0xxxxxx -Dvalue=<value> -Dpassword=<password> -Premote
+```
+
+### 6. To get balance
+```
+$> mvn aion4j:get-balance -Dweb3rpc.url=http://host:port -Daddress=a0xxxx -Premote
+```
+
+### 7. To get logs
+
+```
+$> mvn aion4j:get-logs -Dweb3rpc.url=http://host:port [-DfromBlock=<blockno>] [-DtoBlock=<blockno>] [-Daddress=[comma separated addresses]] [-Dtopics=[comma separated topics]] [-Dblockhash=<blockhash>] -Premote
+```
 
 
 
