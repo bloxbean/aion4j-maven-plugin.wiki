@@ -105,12 +105,9 @@ $> mvn aion4j:get-balance -Daddress=<address>
 ```
 
 ### 4. To create a new account with balance
-```
-### 8. To create a new account
 This creates the specified account in storage with the provided balance for testing.
 ```
 $> mvn aion4j:create-account -Daddress=a0xxxxx -Dbalance=<value>
-```
 ```
 
 ## Using Aion Kernel (AVM Testnet)
