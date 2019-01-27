@@ -114,7 +114,7 @@ $> mvn aion4j:create-account -Daddress=a0xxxxx -Dbalance=<value>
 For remote deployment support, there is a separate &lt;profile&gt; section in the pom.xml with profile id "remote". So to trigger aion4j goals for remote Aion kernel, you need to pass "-Premote"  in the maven command.
 Alternatively, you can change the "mode" property in the plugin configuration (pom.xml) to "remote" to enable remote deployment by default.
 
-The aion4j maven goals takes information like web3rpc.url, address from one of the below in the following order
+The aion4j maven goals take information like web3rpc.url, address from one of the below in the following order
 * -D properties in maven command.  
 Example:
 ```
