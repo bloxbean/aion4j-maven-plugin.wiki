@@ -1,4 +1,4 @@
-This document provides a quickest way to try development on embedded AVM. Some of the details are skipped to keep this document small. For detail user guide, please refer to [Aion4j Maven Plugin User Guide](https://github.com/satran004/aion4j-maven-plugin/wiki/Aion4j-Maven-Plugin---User-Guide) 
+This document provides the quickest way to try development on embedded AVM. Some of the details are skipped to keep this document small. For detailed user guide, please refer to [Aion4j Maven Plugin User Guide](https://github.com/satran004/aion4j-maven-plugin/wiki/Aion4j-Maven-Plugin---User-Guide) 
 
 ### Pre-requisites
 1. Java 10 and above
