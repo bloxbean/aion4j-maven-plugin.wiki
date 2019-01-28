@@ -38,7 +38,7 @@ $> mvn initialize
 ```
 $> mvn clean install
 ```
-Note: During build, the plugin checks for apis which are not allowed in the java smart contract and shows the error accordingly.
+**Note:** During build, the plugin checks for apis which are not allowed in the java smart contract and shows the error accordingly.
 
 ## Using Embedded AVM
 
@@ -47,10 +47,10 @@ Note: During build, the plugin checks for apis which are not allowed in the java
 ```
 $> mvn aion4j:deploy
 ```
-Note: The deployer address is taken from the "&lt;localDefaultAddress&gt;" property in the plugin configuration section in pom.xml. You can also pass the deployer address as "-Daddress=a0xxxxx" in the above command. 
+**Note:** The deployer address is taken from the "&lt;localDefaultAddress&gt;" property in the plugin configuration section in pom.xml. You can also pass the deployer address as "-Daddress=a0xxxxx" in the above command. 
 To make the deployment process easier, by default, the plugin creates an account for the deployer if it is not there and allocate some balance to it.
 
-AVM storage path: The plugin creates the storage folder for AVM under $project_dir/target/storage folder. This folder is deleted every time "mvn clean" is executed. If you don't want to delete the storage folder during "clean" phase or you want to use it for multiple projects, you can configure it through "&lt;storagePath&gt;" property in the plugin configuration. 
+**AVM storage path:** The plugin creates the storage folder for AVM under $project_dir/target/storage folder. This folder is deleted every time "mvn clean" is executed. If you don't want to delete the storage folder during "clean" phase or you want to use it for multiple projects, you can configure it through "&lt;storagePath&gt;" property in the plugin configuration. 
 
 The plugin stores the last deployed address of the dapp jar in a config file under storage folder. So you don't need to provide contract address during method call.
 
@@ -75,7 +75,7 @@ The aion4j:call goal syntax is as below:
 ```
 $> mvn aion4j:call -Dmethod=<method_name> -Dargs="<arg_type> <arg_value> <arg_type> <arg_value> ..."
 ```
-Note: You can also optionally pass -Daddress=<address> if you don't want to use the "localDefaultAddress" mentioned in the plugin configuration in pom.xml.
+**Note:** You can also optionally pass -Daddress=<address> if you don't want to use the "localDefaultAddress" mentioned in the plugin configuration in pom.xml.
 
 The supported arg_types are
 
@@ -156,6 +156,7 @@ export address=a0xxxxxxxx
 For Windows
 export address=a0xxxxx
 ```
+**Note:** You can ignore -Dweb3rpc.url property in the following commands if you have already set that through environment variable or pom.xml configuration.
 
 ### 1. To unlock the account and deploy, run
 
@@ -187,7 +188,7 @@ This goal makes a web3 rpc call for "eth_call" function to remote kernel.
 $> mvn aion4j:call -Dweb3rpc.url=http://host:port -Daddress=a0xxxx -Dcontract=a0xxxxxx -Dmethod=greet -Dargs="-T AVMTestnet" -Premote
 ```
 
-or, if web3rpc.url and address are set as environment variable (through export / set command), use following
+or, if web3rpc.url and address are set as environment variable or pom.xml, use following
 
 ```
 mvn aion4j:call -Dcontract=a0xxxxxx -Dmethod=greet -Dargs="-T AVMTestnet" -Premote
@@ -199,7 +200,7 @@ This goal makes a web3 rpc call for "eth_sendTransaction" function to remote ker
 $> mvn aion4j:contract-txn -Dweb3rpc.url=http://host:port -Daddress=a0xxxx -Dcontract=a0xxxxxx -Dmethod=greet -Dargs="-T AVMTestnet" -Premote
 ```
 
-or, if web3rpc.url and address are set as environment variable (through export / set command), use following
+or, if web3rpc.url and address are set as environment variable or pom.xml, use following
 
 ```
 $> mvn aion4j:contract-txn -Dcontract=a0xxxxxx -Dmethod=greet -Dargs="-T AVMTestnet" -Premote
