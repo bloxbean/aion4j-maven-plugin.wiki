@@ -1,9 +1,14 @@
 Aion4j Maven Plugin provides end to end development support for AVM based smart contract in java. It supports development on both embedded AVM and remote Aion kernel. 
 
+1. [Setup and Build](#setup_build)
+2. [Using embedded AVM](#using_embedded)
+3. [Using remote kernel (AVM Testnet)](#using_remote)
+
 ### Pre-requisites
 1. Java 10 and above
 2. Maven 3.5.4 and above
 
+<a name="setup_build"></a>
 ### 1. Create AVM java project
 The fastest way to create a AVM project is using a maven archetype - [avm-archetype](https://github.com/satran004/avm-archetype).
 
@@ -57,6 +62,7 @@ $> mvn clean install
 ```
 **Note:** During build, the plugin checks for apis which are not allowed in the java smart contract and shows the error accordingly.
 
+<a name="using_embedded"></a>
 ## Using Embedded AVM
 
 ### 1. Deploy your first AVM smart contract in an embedded AVM
@@ -127,6 +133,7 @@ This creates the specified account in storage with the provided balance for test
 $> mvn aion4j:create-account -Daddress=a0xxxxx -Dbalance=<value>
 ```
 
+<a name="using_remote"></a>
 ## Using Aion Kernel (AVM Testnet)
 For remote deployment support, there is a separate &lt;profile&gt; section in the pom.xml with profile id "remote". So to trigger aion4j goals for remote Aion kernel, you need to pass "-Premote"  in the maven command.
 Alternatively, you can change the "mode" property in the plugin configuration (pom.xml) to "remote" to enable remote deployment by default.
