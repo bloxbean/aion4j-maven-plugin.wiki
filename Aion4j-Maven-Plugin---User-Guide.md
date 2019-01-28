@@ -27,6 +27,23 @@ Edit pom.xml file in the generated project and change &lt;aion4j.maven.plugin&gt
   ...
 </properties>
 ``` 
+**Contract Main-class**:
+
+Verify contract's main class is same as entry in **mainClass** element in pom.xml's plugin section. 
+```
+<plugin>
+     <groupId>org.apache.maven.plugins</groupId>
+     <artifactId>maven-jar-plugin</artifactId>
+     <configuration>
+        <archive>
+         <manifest>
+            <mainClass>org.test.HelloAvm</mainClass>
+         </manifest>
+        </archive>
+      </configuration>
+</plugin>
+```
+
 ### 3. Initialize and copy required AVM libraries
 By default, the plugin will copy required avm jars to the lib folder under the project directory. But you can also point to a different avm lib folder by changing "avmLibDir" property in aion4j plugin configuration in pom.xml if you want to use a different version of AVM. But for now, let's use the default avm version bundled in the plugin.
 
