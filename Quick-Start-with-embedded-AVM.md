@@ -1,4 +1,4 @@
-Aion4j Maven Plugin provides end to end development support for AVM based smart contract in java. It supports development on both embedded AVM and remote Aion kernel. 
+This document provides a quickest way to try development on embedded AVM. Some of the details are skipped to keep this document small. For detail user guide, please refer to [Aion4j Maven Plugin User Guide](https://github.com/satran004/aion4j-maven-plugin/wiki/Aion4j-Maven-Plugin---User-Guide) 
 
 ### Pre-requisites
 1. Java 10 and above
@@ -12,8 +12,7 @@ Run the following maven command to create an AVM project.
 ```
 $> mvn archetype:generate -DarchetypeGroupId=org.aion4j -DarchetypeArtifactId=avm-archetype -DarchetypeVersion=0.3
 ```
-Follow the instruction to enter groupId, artifactId and package information to generate the project.
-The generated project has a sample HelloAVM contract.
+Follow the instruction to enter groupId, artifactId and package information.
 
 ### 2. Edit pom.xml
 
@@ -46,15 +45,6 @@ The archetype generated project comes with a sample java smart contract. To invo
 ```
 $> mvn aion4j:call -Dmethod=greet -Dargs="-T AVM"
 ```
-The output should be something similar:
-
-[INFO] ****************  Method call result  ****************
-
-[INFO] Data       : Hello AVM
-
-[INFO] Energy used: 66414
-
-[INFO] *********************************************************
 
 ### 3. Get the balance
 To get the balance of the default address.
