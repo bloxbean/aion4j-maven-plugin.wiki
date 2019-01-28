@@ -4,7 +4,8 @@
 2. storagePath
 3. mode
 4. localDefaultAddress
-5. dappJar
+5. web3rpcUrl
+6. dappJar
 
 #### Other properties for mvn command line
 1. gas
