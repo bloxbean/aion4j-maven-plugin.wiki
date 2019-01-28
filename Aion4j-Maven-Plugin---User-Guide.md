@@ -114,20 +114,48 @@ $> mvn aion4j:create-account -Daddress=a0xxxxx -Dbalance=<value>
 For remote deployment support, there is a separate &lt;profile&gt; section in the pom.xml with profile id "remote". So to trigger aion4j goals for remote Aion kernel, you need to pass "-Premote"  in the maven command.
 Alternatively, you can change the "mode" property in the plugin configuration (pom.xml) to "remote" to enable remote deployment by default.
 
-The aion4j maven goals take information like web3rpc.url, address from one of the below in the following order
+#### Web3 Rpc Url
+The aion4j plugin needs the url to web3 rpc endpoint. This can be provided in pom.xml through web3rpcUrl property in plugin configuration. You edit the pom.xml to update web3rpcUrl property for plugin configuration in "remote" profile.
+```
+<configuration>
+      ...
+      <web3rpcUrl>http://host:port</web3rpcUrl>
+</configuration>
+```
+Alternatively, you can provide web3 rpc url information through
+* -Dweb3rpc.url=http://host:port in maven command line
+```
+$> mvn aion4j:deploy -Dweb3rpc.url=http://<host>:<port> ...
+```
+* Setting web3rpc_url environment variable
+```
+For Mac / Linux : 
+$> export web3rpc_url=http://host:port
+
+For Windows
+c:> set web3rpc_url=http://host:port
+
+```
+Note: To set web3rpc.url through environment variable, you need to set/export web3rpc_url. "." should be replaced with "_".
+
+#### Address
+The aion4j maven goals use account address in different goals to do different operations. You can pass the address information using one of the following methods
+
 * -D properties in maven command.  
 Example:
 ```
-mvn aion4j:deploy -Dweb3rpc.url=http://host:port -Daddress=ax000000 -Premote
+mvn aion4j:deploy -Daddress=ax000000 ...
 ```
-* Through environment variables. In this approach, you don't need to pass address, web3rpc.url in the mvn command.
+* Through environment variables. In this approach, you don't need to always pass address in the mvn command.
 Example: 
 
 ```
-export web3rpc_url=http://<host>:<port>
+For Mac / Linux
 export address=a0xxxxxxxx
+
+For Windows
+export address=a0xxxxx
 ```
-Note: To set web3rpc.url through environment variable, you need to set/export web3rpc_url. "." should be replaced with "_".
 
 ### 1. To unlock the account and deploy, run
 
@@ -137,7 +165,7 @@ You should get a transaction hash as output.
 $> mvn aion4j:deploy -Dweb3rpc.url=http://host:port -Daddress=ax00000 -Dpassword=<password> -Premote
 ```
 
-You can also unlock the account explicitely and then deploy 
+You can also unlock the account explicitly and then deploy 
 ```
 $> mvn aion4j:unlock -Dweb3rpc.url=http://host:port -Daddress=ax00000 -Premote
 $> mvn aion4j:deploy -Dweb3rpc.url=http://host:port -Daddress=ax00000 -Premote
