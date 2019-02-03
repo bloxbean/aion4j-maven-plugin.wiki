@@ -41,7 +41,7 @@ Verify contract's main class is same as entry in **contract.main.class** propert
 ```
 **Class-Verifier for whitelist classes**
 
-To enable class-verifier goal which verifies usage of apis in the contract for allowed classes, you need to make sure that "class-verifier" goal is uncommented in pom.xml. This goal is executed during compile phase of maven build cycle.
+To enable class-verifier goal which verifies usage of allowed apis in the contract, you need to make sure that "class-verifier" goal is uncommented in pom.xml. This goal is executed during compile phase of maven build cycle.
 
 ```
 <goal>class-verifier</goal>
