@@ -34,19 +34,17 @@ Edit pom.xml file in the generated project and change &lt;aion4j.maven.plugin&gt
 ``` 
 **Contract Main-class**:
 
-Verify contract's main class is same as entry in **mainClass** element in pom.xml's plugin section. 
+Verify contract's main class is same as entry in **contract.main.class** property in pom.xml's plugin section. 
+
 ```
-<plugin>
-     <groupId>org.apache.maven.plugins</groupId>
-     <artifactId>maven-jar-plugin</artifactId>
-     <configuration>
-        <archive>
-         <manifest>
-            <mainClass>org.test.HelloAvm</mainClass>
-         </manifest>
-        </archive>
-      </configuration>
-</plugin>
+<contract.main.class>org.test.HelloAvm</contract.main.class>
+```
+**Class-Verifier for whitelist classes**
+
+To enable class-verifier goal which verifies usage of apis in the contract for allowed classes, you need to make sure that "class-verifier" goal is uncommented in pom.xml. This goal is executed during compile phase of maven build cycle.
+
+```
+<goal>class-verifier</goal>
 ```
 
 ### 3. Initialize and copy required AVM libraries
