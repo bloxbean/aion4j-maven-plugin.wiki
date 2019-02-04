@@ -36,6 +36,19 @@ Voilà, your maven Avm smart contract project is created.
 
 **Note**: If you see a prompt to "Maven Project needs to be imported" at the right bottom side of the editor, choose "Enable Auto-Import"
 
+### Open an existing maven based Avm project
+
+* To open an existing Avm project, select File -> Open and choose project folder
+* Intellij has in-built support for maven. So it automatically detects any maven based project
+
+### Opening Avm project using Intellij command launcher
+
+* You can also install Intellij's command line laucher to open the project in Intellij from command line 
+* To install intellij's command line launcher, select "Tools -> Create Command-line Launcher ..."
+* Then you can run the following command inside any project folder to open the project in the editor
+```
+$> idea .
+```
 
 
 
