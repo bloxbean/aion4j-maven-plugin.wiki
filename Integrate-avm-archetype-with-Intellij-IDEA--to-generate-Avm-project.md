@@ -44,11 +44,16 @@ Voilà, your maven Avm smart contract project is created.
 ### 4. Opening Avm project using Intellij command launcher
 
 * You can also install Intellij's command line launcher to open the project in Intellij from command line 
-* To install intellij's command line launcher, select "Tools -> Create Command-line Launcher ..."
+* To install intellij's command line launcher from IDE, select "Tools -> Create Command-line Launcher ..."
 * Then you can run the following command inside any project folder to open the project in the editor
 ```
 $> idea .
 ```
+
+### 5. Run maven command inside Intellij IDE
+
+* You can select "Terminal" tab in the bottom panel. It shows the command prompt. You can execute any maven command from the terminal window inside the IDE
+* Alternatively, you can explore the "Maven" tab at the right side panel of the IDE.
 
 
 
