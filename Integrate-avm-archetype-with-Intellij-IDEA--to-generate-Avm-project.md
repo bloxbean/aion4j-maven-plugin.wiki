@@ -12,7 +12,7 @@ Version: 0.5
 ```
 **Note**: For latest version of avm archetype, please refer to [Avm Archetype](https://github.com/satran004/avm-archetype) project.
 
-* Now you should see avm-archetype in the list of available archetype. You can have multiple version of same archetype.
+* Now you should see avm-archetype in the list of available archetype. You can have multiple versions of same archetype.
 
 ### Create new Avm Project
 
