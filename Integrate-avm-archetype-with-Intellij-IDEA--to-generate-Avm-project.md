@@ -7,7 +7,7 @@ Instead of manually creating new maven based Avm project through "mvn archetype:
 * Enter the following information in the input box
 ```
 Group Id: org.aion4j
-Artifact Id: aion4j-maven-plugin
+Artifact Id: avm-archetype
 Version: 0.5
 ```
 **Note**: For latest version of avm archetype, please refer to [Avm Archetype](https://github.com/satran004/avm-archetype) project.
