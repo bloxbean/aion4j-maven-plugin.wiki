@@ -34,6 +34,8 @@ Version: 1.0-SNAPSHOT
 
 Voilà, your maven Avm smart contract project is created.
 
+**Note**: If you see a prompt to "Maven Project needs to be imported" at the right bottom side of the editor, choose "Enable Auto-Import"
+
 
 
 
