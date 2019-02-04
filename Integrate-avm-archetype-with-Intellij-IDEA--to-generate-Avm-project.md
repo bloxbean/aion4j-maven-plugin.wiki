@@ -1,6 +1,6 @@
 Instead of manually creating new maven based Avm project through "mvn archetype:generate .." command, you can configure the archtype in the Intellij. By doing so, you can generate same maven base Avm project using IDEA's New -> Project option. 
 
-### Configure avm-archetype in Intellij (Only need during first project creation)
+### 1. Configure avm-archetype in Intellij (Only need during first project creation)
 * Select File -> New -> Project
 * Select "Maven" in the left panel
 * Select "Create from archetype" and click "Add Archetype.." button
@@ -14,7 +14,7 @@ Version: 0.5
 
 * Now you should see avm-archetype in the list of available archetype. You can have multiple versions of same archetype.
 
-### Create new Avm Project
+### 2. Create new Avm Project
 
 * Select File -> New -> Project
 * Select "Maven" in the left panel
@@ -36,12 +36,12 @@ Voilà, your maven Avm smart contract project is created.
 
 **Note**: If you see a prompt to "Maven Project needs to be imported" at the right bottom side of the editor, choose "Enable Auto-Import"
 
-### Open an existing maven based Avm project
+### 3. Open an existing maven based Avm project
 
 * To open an existing Avm project, select File -> Open and choose project folder
 * Intellij has in-built support for maven. So it automatically detects any maven based project
 
-### Opening Avm project using Intellij command launcher
+### 4. Opening Avm project using Intellij command launcher
 
 * You can also install Intellij's command line launcher to open the project in Intellij from command line 
 * To install intellij's command line launcher, select "Tools -> Create Command-line Launcher ..."
