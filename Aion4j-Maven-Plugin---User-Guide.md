@@ -207,25 +207,25 @@ You should see a json output. Get the "contractAddress" value for the deployed c
 This goal makes a web3 rpc call for "eth_call" function to remote kernel.
 
 ```
-$> mvn aion4j:call -Dweb3rpc.url=http://host:port -Daddress=a0xxxx -Dcontract=a0xxxxxx -Dmethod=greet -Dargs="-T AVMTestnet" -Premote
+$> mvn aion4j:call -Dweb3rpc.url=http://host:port -Daddress=a0xxxx -Dcontract=a0xxxxxx -Dmethod=greet -Dargs="-T AVMTestnet" [-Dvalue=<value>] -Premote
 ```
 
 or, if web3rpc.url and address are set as environment variable or pom.xml, use following
 
 ```
-mvn aion4j:call -Dcontract=a0xxxxxx -Dmethod=greet -Dargs="-T AVMTestnet" -Premote
+mvn aion4j:call -Dcontract=a0xxxxxx -Dmethod=greet -Dargs="-T AVMTestnet" [-Dvalue=<value>] -Premote
 ```
 ### 4. Send contract transaction
 This goal makes a web3 rpc call for "eth_sendTransaction" function to remote kernel
 
 ```
-$> mvn aion4j:contract-txn -Dweb3rpc.url=http://host:port -Daddress=a0xxxx -Dcontract=a0xxxxxx -Dmethod=greet -Dargs="-T AVMTestnet" -Premote
+$> mvn aion4j:contract-txn -Dweb3rpc.url=http://host:port -Daddress=a0xxxx -Dcontract=a0xxxxxx -Dmethod=greet -Dargs="-T AVMTestnet" [-Dvalue=<value>] -Premote
 ```
 
 or, if web3rpc.url and address are set as environment variable or pom.xml, use following
 
 ```
-$> mvn aion4j:contract-txn -Dcontract=a0xxxxxx -Dmethod=greet -Dargs="-T AVMTestnet" -Premote
+$> mvn aion4j:contract-txn -Dcontract=a0xxxxxx -Dmethod=greet -Dargs="-T AVMTestnet" [-Dvalue=<value>] -Premote
 ```
 ### 5. To transfer from one address to another
 
