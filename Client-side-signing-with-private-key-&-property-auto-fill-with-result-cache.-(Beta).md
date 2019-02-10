@@ -68,6 +68,6 @@ $> mvn aion4j:call -Dmethod=greet -Dargs="-T AVM" -Premote
 $> mvn clean     //Reset / clean the result cache
 ```
 
-
+Note: You can still optionally pass -Dcontract or -DtxHash if you want to override the default value in the cache.
 
 
