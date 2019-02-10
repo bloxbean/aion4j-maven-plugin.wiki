@@ -48,7 +48,7 @@ The value of these properties are automatically fetched from cache by different 
 
 So to deploy and test a smart contract on remote kernel with client side signing and auto-fill feature using result cache, here is  a sample flow
 
-_**Assumption:**_ You have already set private key as an environment variable.
+_**Assumption:**_ You have already set private key as an environment variable. web3 rpc endpoint has already been set in pom.xml or through environment variable.
 
 ```
 $> mvn clean install
