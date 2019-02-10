@@ -10,5 +10,10 @@
 #### Other properties for mvn command line
 1. gas
 2. gasPrice
+3. contract
+4. txHash
+5. address
+6. pk
+7. password
 
 
