@@ -28,7 +28,7 @@ Edit pom.xml file in the generated project and change &lt;aion4j.maven.plugin&gt
 ```
 <properties>
   ...
-   <aion4j.plugin.version>0.4.4</aion4j.plugin.version>
+   <aion4j.plugin.version>0.4.5</aion4j.plugin.version>
   ...
 </properties>
 ``` 
