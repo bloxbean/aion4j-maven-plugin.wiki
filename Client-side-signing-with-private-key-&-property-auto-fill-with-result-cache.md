@@ -1,5 +1,3 @@
-The following features are currently in testing phase and supported in version **0.4.5-beta1** and above.
-
 ### 1. Client side transaction signing with private key
 
 Benefit :
