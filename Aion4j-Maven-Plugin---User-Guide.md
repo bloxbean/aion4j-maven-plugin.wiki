@@ -247,8 +247,8 @@ $> mvn aion4j:create-account -Dweb3rpc.url=http://host:port -Dpassword=test123 -
 ```
 $> mvn aion4j:get-logs -Dweb3rpc.url=http://host:port [-DfromBlock=<blockno>] [-DtoBlock=<blockno>] [-Daddress=[comma separated addresses]] [-Dtopics=[comma separated topics]] [-Dblockhash=<blockhash>] -Premote
 ```
-<a href="client_side_signing"></a>
-## Using Aion Kernel without account management (Exp: Nodesmith)
+<a name="client_side_signing"></a>
+## Using Aion Kernel without account management (e.g; Nodesmith)
 The plugin also supports the client side transaction signing where the private key never leaves client's machine.
 
 To know how to use client-side signing with private key and post transaction, please follow the below link
