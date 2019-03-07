@@ -8,7 +8,7 @@ Instead of manually creating new maven based Avm project through "mvn archetype:
 ```
 Group Id: org.aion4j
 Artifact Id: avm-archetype
-Version: 0.5
+Version: 0.6
 ```
 **Note**: For latest version of avm archetype, please refer to [Avm Archetype](https://github.com/satran004/avm-archetype) project.
 
