@@ -16,7 +16,7 @@ The fastest way to create a AVM project is using a maven archetype - [avm-archet
 Run the following maven command to create an AVM project. 
 
 ```
-$> mvn archetype:generate -DarchetypeGroupId=org.aion4j -DarchetypeArtifactId=avm-archetype -DarchetypeVersion=0.6
+$> mvn archetype:generate -DarchetypeGroupId=org.aion4j -DarchetypeArtifactId=avm-archetype -DarchetypeVersion=0.11
 ```
 Follow the instruction to enter groupId, artifactId and package information to generate the project.
 
@@ -29,7 +29,7 @@ Edit pom.xml file in the generated project and change &lt;aion4j.maven.plugin&gt
 ```
 <properties>
   ...
-   <aion4j.plugin.version>0.4.9</aion4j.plugin.version>
+   <aion4j.plugin.version>0.5.1</aion4j.plugin.version>
   ...
 </properties>
 ``` 
