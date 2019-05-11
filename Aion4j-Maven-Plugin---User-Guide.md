@@ -253,7 +253,7 @@ The plugin also supports the client side transaction signing where the private k
 
 To know how to use client-side signing with private key and post transaction, please follow the below link
 
-[Client side signing with private key](https://github.com/satran004/aion4j-maven-plugin/wiki/Client-side-signing-with-private-key-&-property-auto-fill-with-result-cache)
+[Client side signing with private key](https://github.com/bloxbean/aion4j-maven-plugin/wiki/Client-side-signing-with-private-key-&-property-auto-fill-with-result-cache)
 
 
 
