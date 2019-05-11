@@ -10,7 +10,7 @@ Group Id: org.aion4j
 Artifact Id: avm-archetype
 Version: 0.6
 ```
-**Note**: For latest version of avm archetype, please refer to [Avm Archetype](https://github.com/satran004/avm-archetype) project.
+**Note**: For latest version of avm archetype, please refer to [Avm Archetype](https://github.com/bloxbean/avm-archetype) project.
 
 * Now you should see avm-archetype in the list of available archetype. You can have multiple versions of same archetype.
 
