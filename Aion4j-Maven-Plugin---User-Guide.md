@@ -11,12 +11,12 @@ Aion4j Maven Plugin provides end to end development support for AVM based smart 
 
 <a name="setup_build"></a>
 ### 1. Create AVM java project
-The fastest way to create a AVM project is using a maven archetype - [avm-archetype](https://github.com/satran004/avm-archetype).
+The fastest way to create a AVM project is using a maven archetype - [avm-archetype](https://github.com/bloxbean/avm-archetype).
 
 Run the following maven command to create an AVM project. 
 
 ```
-$> mvn archetype:generate -DarchetypeGroupId=org.aion4j -DarchetypeArtifactId=avm-archetype -DarchetypeVersion=0.17
+$> mvn archetype:generate -DarchetypeGroupId=org.aion4j -DarchetypeArtifactId=avm-archetype -DarchetypeVersion=0.18
 ```
 Follow the instruction to enter groupId, artifactId and package information to generate the project.
 
@@ -24,7 +24,7 @@ The generated project has a sample HelloAVM contract.
 
 ### 2. Edit pom.xml
 
-Edit pom.xml file in the generated project and change &lt;aion4j.maven.plugin&gt; version to the latest release version. Please refer to [aion4j maven plugin](https://github.com/satran004/aion4j-maven-plugin) project page for the latest release version.
+Edit pom.xml file in the generated project and change &lt;aion4j.maven.plugin&gt; version to the latest release version. Please refer to [aion4j maven plugin](https://github.com/bloxbean/aion4j-maven-plugin) project page for the latest release version.
 
 ```
 <properties>
