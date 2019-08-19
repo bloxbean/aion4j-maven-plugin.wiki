@@ -19,7 +19,7 @@ The following is a sample flow for account top-up using maven. When developer ru
 1. Maven plugin creates a new account and shows both address and private key.
 2. Maven plugin checks the account balance in testnet network.
 3. If, account balance is zero, Maven plugin tries to allocate some initial balance to the newly created account. The following steps are done if it's an account with zero balance:
-     * Maven plugin makes a call to ```http://<faucet-web-service-url/challenge``` to get a challenge. The faucet service creates a challenge in server side and sends it back to maven client.
+     * Maven plugin makes a call to ```http://<faucet-web-service-url/challenge``` to get a challenge. The **Faucet service** creates a challenge in server side and sends it back to maven client.
 The challenge has mainly three components - challenge no, difficulty, a random string. The faucet service keeps the challenge in server side for sometime (~ 2min), so that it can be used for verification later.
      
      * After getting the challenge from faucet-service, Maven plugin now tries to generate a HashCash value with the difficulty level in the challenge. Maven plugin finds the solution for the challenge with data (challenge no and random string)
