@@ -47,7 +47,7 @@ $> mvn aion4j:account -Dlist
 ```
 $> mvn aion4j:account -Dlist-with-balance
 ```
-* **Clear all test accounts **
+* **Clear all test accounts**
 
 This command removes all test accounts from local cache. The list command after clear does not return anything.
 
