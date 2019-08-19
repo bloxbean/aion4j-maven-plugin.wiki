@@ -13,7 +13,7 @@ If you are setting it in pom.xml's remote profile section, you need to pass ```-
 
 ## Commands
 
-The aion4j:account goal provides support for account specific operations.
+The ```aion4j:account``` goal provides support for account specific operations.
 
 ### Usage:
 ```
