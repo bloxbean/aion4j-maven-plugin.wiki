@@ -34,7 +34,14 @@ The challenge has mainly three components challenge no, difficulty, a random str
       * Once the initial top-up is done for an account, the centralized Faucet service is no longer required for that account.
 
       * Maven plugin now sends ```topup``` method call transaction to the smart contract. But using newly created client address and private key.
-      * The Faucet smart contract checks if the registerAddress method has already been called for the account.
+      * The Faucet smart contract checks if the registerAddress method has already been called for the account. It checks the registered address map to find that.
+      * If ```registerAddress``` is already done, the smart contract now transfers some per-defined amount of Aion coins to the address.
+      * The smart contract also checks if the number of top-up requests for an account is below the daily limit. (Currently 3 times per 24hrs)
+
+The Faucet smart contract has following accounts:
+  - Owner account: Needed for deployment, add operator account, get refund balance during contract destruction.
+  - Operator account: Multiple operator accounts. Operator account is used to do the registration of a new address and initial top-up;
+  - Account : User's account asking for top-up.
      
    
 
