@@ -1,4 +1,4 @@
-(Supported in version: 0.7.1 and above)
+(Supported in version: 0.7.2 and above)
 
 Aion4j Faucet support helps developers to get Aion Testnet tokens (currently Mastery) directly from Aion4j Maven Plugin. It also provides account management support for test accounts. This could be useful for developers to manage their test accounts at one place. 
 
