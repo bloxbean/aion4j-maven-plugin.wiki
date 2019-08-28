@@ -1,5 +1,6 @@
 ## 0.7.2
 * Support for latest AVM library release (https://github.com/aionnetwork/AVM/releases/tag/latest-tooling)
+* Support ABI version 1 
 * ABI support for BigInteger and BigInteger[]. BigInteger argument value can be passed from command line as
 ```
 -K  value                       - Single value
