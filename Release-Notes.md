@@ -1,0 +1,14 @@
+## 0.7.2
+* Support for latest AVM library release (https://github.com/aionnetwork/AVM/releases/tag/latest-tooling)
+* ABI support for BigInteger and BigInteger[]. BigInteger argument value can be passed from command line as
+```
+-K  value                       - Single value
+-K  value1 value2 ... valuen    - 1D array
+```
+* Faucet : Get Mastery Testnet tokens directly from maven command
+* Test account management : Manage all your test accounts using aion4j:account command
+* Details about Aion Faucet support: 
+   
+   https://docs.aion.network/docs/faucet#section-mechanism
+
+   https://github.com/bloxbean/aion4j-maven-plugin/wiki/Aion4j-Faucet-and-Test-Account-Management-Support
