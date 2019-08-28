@@ -6,6 +6,7 @@
 -K  value                       - Single value
 -K  value1 value2 ... valuen    - 1D array
 ```
+* Integration with new enhanced Jar Optimizer (Renamer, Constant Remover)
 * Faucet : Get Mastery Testnet tokens directly from maven command
 * Test account management : Manage all your test accounts using aion4j:account command
 * Details about Aion Faucet support: 
