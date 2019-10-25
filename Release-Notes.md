@@ -1,3 +1,11 @@
+## 0.8.0
+* Avm 1.5
+* Aion4j Faucet support enhancements
+* Test Support code generation (https://github.com/bloxbean/aion4j-code-generator/wiki/Avm-Contract---TestSupport-Code-generation)
+* Js Client code generation  (https://github.com/bloxbean/aion4j-code-generator/wiki/Avm-Contract-----Javascript-Client-code-generation)
+* Value support in deployment
+* Changes required for debugging support in IntelliJ IDEA Plugin
+
 ## 0.7.2
 * Support for latest AVM library release (https://github.com/aionnetwork/AVM/releases/tag/latest-tooling)
 * Support ABI version 1 
