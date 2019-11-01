@@ -1,4 +1,4 @@
-AVM 2.0 provides support for meta-transaction. It provides an api ```Blockchain.invokeTransaction(bytes, energy)``` to invoke an encoded meta-transactions.
+AVM 2.0 provides support for meta-transaction(which is called Invokable). It provides an api ```Blockchain.invokeTransaction(bytes, energy)``` to execute an encoded meta-transactions.
 
 How it works ?
 - Sign and encode a transaction with sender's private key.
@@ -22,7 +22,7 @@ $> mvn aion4j:create-invokable [-Dpk=<private_key>] [-Dto=<destination_address>]
 **Notes:**
 
 * pk - Sender's private key can be passed as -Dpk or can be set as an environment variable "pk".
-* executor - If executor address is null, anyone can execute this meta-transaction. If specified, only the specified account can execute this meta-transaction. 
+* executor - It's an optional parameter. It's the contract which can execute the invokable transaction. If executor address is not specified, any contract can execute this invokable transaction.
 * nonce - It's an optional parameter. It's not required if -DfetchNonce option is there.
 * fetchNonce - If this option is there, plugin automatically fetches the nonce value from the kernel. (Both local & remote)
 * data - It's an optional parameter. Any data in hex.
