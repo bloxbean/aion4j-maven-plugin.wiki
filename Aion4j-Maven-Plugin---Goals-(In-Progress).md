@@ -14,4 +14,7 @@
 | aion4j:get-receipt    |                                                                                  |
 | aion4j:get-logs       |                                                                                  |
 | aion4j:postpack       |                                                                                  |
-|                        | |
+| aion4j:account        |                                                                                  |
+| aion4j:create-invokable |                                                                                |
+| aion4j:generate-js-client |                                                                              |
+| aion4j:generate-test-support |                                                                           |
