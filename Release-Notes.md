@@ -1,3 +1,7 @@
+## 1.0.0
+* Avm 2.0
+* Aion4j Faucet support for Amity Testnet
+
 ## 0.8.0
 * Avm 1.5
 * Aion4j Faucet support enhancements
