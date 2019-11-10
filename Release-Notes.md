@@ -1,5 +1,6 @@
 ## 1.0.0
 * Avm 2.0
+* Meta Transaction (Invokable) support (https://github.com/bloxbean/aion4j-maven-plugin/wiki/Testing-meta-transactions-with-Aion4j)
 * Aion4j Faucet support for Amity Testnet
 
 ## 0.8.0
