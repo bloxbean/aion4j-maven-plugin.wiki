@@ -9,7 +9,7 @@ Aion4j provides support to test meta-transaction both in local embedded AVM envi
 
 **Pre-requisites**
 
-* **Aion4j Maven Plugin 1.0.0-beta1 and above**
+* **Aion4j Maven Plugin 1.0.0 and above**
 
 ## Encode a meta-transaction using sender's private key
 
