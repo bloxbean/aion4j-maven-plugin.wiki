@@ -1,1 +1,1 @@
-https://github.com/bloxbean/aion4j-code-generator/wiki/Avm-Contract-----Javascript-Client-code-generation
+Please check here. https://github.com/bloxbean/aion4j-code-generator/wiki/Avm-Contract-----Javascript-Client-code-generation
